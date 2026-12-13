@@ -1,3 +1,5 @@
+![MK-VoiceKit — project banner](assets/banner.svg)
+
 # MK VoiceKit
 
 Read anything aloud in your browser — a free, local-first text-to-speech workspace with no account, no upload, and no server-side storage.
@@ -286,3 +288,8 @@ Open-Source Builder.
 ---
 
 Built and maintained by Kazi Musharraf. Open source for everyone.
+
+
+## Preview
+
+![MK-VoiceKit live screenshot](assets/screenshots/MK-VoiceKit.png)
